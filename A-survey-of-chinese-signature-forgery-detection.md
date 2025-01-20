@@ -1,4 +1,3 @@
-# A survey of chinese signature forgery detection
 
 Welcome to the signature-forgery-detection wiki!
 
