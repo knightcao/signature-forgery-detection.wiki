@@ -3,7 +3,9 @@ Welcome to the signature-forgery-detection wiki!
 
 ## benchmark
 
-* [yan2022signature] 
+* **[yan2022signature]** 
+
+published by CVPR 2022
 
 [Paper](https://openaccess.thecvf.com/content/CVPR2022W/SketchDL/html/Yan_Signature_Detection_Restoration_and_Verification_A_Novel_Chinese_Document_Signature_CVPRW_2022_paper.html)
 [Dataset](https://github.com/dskezju/Chisig)
@@ -18,7 +20,9 @@ Welcome to the signature-forgery-detection wiki!
 
 ## Signature Verification
 
-* DetailSemNet [Shih2024DetailSemNet]
+* **DetailSemNet [Shih2024DetailSemNet]**
+
+published by ECCV 2024
 
 [paper](https://fq.pkwyx.com/default/https/www.ecva.net/papers/eccv_2024/papers_ECCV/papers/03694.pdf)
 [Code](https://github.com/nycu-acm/DetailSemNet_OSV)
